@@ -1,5 +1,5 @@
 # Telegram Link Summarizer Bot
-# На даний момент бот може зчитувати інформацію не з усіх сайтів та відео.
+# На даний момент бот не працює.
 
 ![n8n](https://img.shields.io/badge/n8n-io-%23EA4B71.svg?style=for-the-badge&logo=n8n&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)
