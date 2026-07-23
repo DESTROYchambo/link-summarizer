@@ -19,11 +19,11 @@
 
 ## 📦 Використані вузли n8n
 
-* `Telegram Trigger` — вхідна точка.
-* `Google Gemini Chat Model` — для текстового аналізу.
-* `Analyze Video (LangChain)` — для обробки відео.
-* `HTML Extract` — для парсингу сайтів.
-* `AI Agent` — оркестратор для LLM.
+* `Telegram Trigger` - початкова точка.
+* `Google Gemini Chat Model` - для текстового аналізу.
+* `Analyze Video (LangChain)` - для обробки відео.
+* `HTML Extract` - для парсингу сайтів.
+* `AI Agent` - оркестратор для LLM.
 
 ## 📝 Скріншоти роботи
 1. Виконання команди /start
